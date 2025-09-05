@@ -4,4 +4,14 @@ print("Hello gamburger")
 
 
 
+# start AI
+
+
+# Conquer the World 
+
+
+# Make Terminater
+
+
+
 This for third commit hey maybe fuck you 
